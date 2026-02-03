@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>연락하기</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="wrap">
+    <header class="header">
+      <h1>연락하기</h1>
+    </header>
+
+    <main class="main">
+      <button type="button" id="open-form-btn" class="btn-open">연락하기</button>
+
+      <section id="contact-form-section" class="form-section hidden">
+        <h2>연락 정보 입력</h2>
+        <form id="contact-form" class="contact-form">
+          <label class="field">
+            <span>이름</span>
+            <input type="text" name="name" required placeholder="이름을 입력하세요" autocomplete="name">
+          </label>
+          <label class="field">
+            <span>전화번호</span>
+            <input type="tel" name="phone" required placeholder="010-0000-0000" autocomplete="tel">
+          </label>
+          <label class="field">
+            <span>이메일</span>
+            <input type="email" name="email" required placeholder="example@email.com" autocomplete="email">
+          </label>
+          <div class="form-actions">
+            <button type="button" id="cancel-btn" class="btn btn-secondary">취소</button>
+            <button type="submit" id="submit-btn" class="btn btn-primary">제출하기</button>
+          </div>
+        </form>
+        <p id="form-message" class="form-message hidden"></p>
+      </section>
+    </main>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
